@@ -1,0 +1,19 @@
+# Local recovery outputs
+out/
+dist/
+project-rescue-*.json
+*.bundle
+*.bundle.report.json
+
+# PowerShell and test scratch files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Editor-local settings
+.vscode/
+
+# OS metadata
+Thumbs.db
+.DS_Store
